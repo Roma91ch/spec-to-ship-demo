@@ -15,6 +15,7 @@ nonisolated struct SplitCalculator: Equatable {
     var bill: Decimal
     var people: Int
     var preset: TipPreset = .default
+    var roundUp = false
 
     var tip: Decimal { bill > 0 ? bill * preset.rate : 0 }
 
@@ -22,6 +23,19 @@ nonisolated struct SplitCalculator: Equatable {
 
     var perPerson: Decimal {
         guard people > 0 else { return 0 }
-        return total / Decimal(people)
+        let exact = total / Decimal(people)
+        return roundUp ? Self.roundedUp(exact) : exact
+    }
+
+    var roundUpExtra: Decimal {
+        guard roundUp, people > 0 else { return 0 }
+        return perPerson * Decimal(people) - total
+    }
+
+    private static func roundedUp(_ value: Decimal) -> Decimal {
+        var input = value
+        var result = Decimal()
+        NSDecimalRound(&result, &input, 0, .up)
+        return result
     }
 }
