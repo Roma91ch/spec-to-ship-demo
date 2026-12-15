@@ -28,4 +28,20 @@ struct SplitCalculatorTests {
     @Test func zeroPeopleCostsNothing() {
         #expect(SplitCalculator(bill: 90, people: 0).perPerson == 0)
     }
+
+    @Test func roundUpRaisesEachShare() {
+        let calculator = SplitCalculator(bill: 100, people: 3, preset: .fifteen, roundUp: true)
+        #expect(calculator.perPerson == 39)
+    }
+
+    @Test func roundUpExtraIsTheSurplus() {
+        let calculator = SplitCalculator(bill: 100, people: 3, preset: .fifteen, roundUp: true)
+        #expect(calculator.roundUpExtra == 2)
+    }
+
+    @Test func roundUpOffKeepsExactShare() {
+        let calculator = SplitCalculator(bill: 80, people: 4, preset: .twenty)
+        #expect(calculator.perPerson == 24)
+        #expect(calculator.roundUpExtra == 0)
+    }
 }

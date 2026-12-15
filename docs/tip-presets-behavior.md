@@ -13,8 +13,8 @@ Source of truth for umbrella #3. Each rule has a stable ID; the Test column name
 | --- | --- | --- |
 | R1 | A Tip Preset (0%, 10%, 15%, 20%) sets the tip as a share of the bill; the default is 15%. | `tipFollowsPreset` |
 | R2 | The Total is bill plus tip; each person's Share is the Total divided by people. | `sharesTheTotal` |
-| R3 | With Round-up on, each Share goes up to the next whole dollar and the screen shows the extra amount paid. | pending |
-| R4 | The preset picker and Round-up toggle stay readable and usable at every Dynamic Type size up to AX5. | manual: AX5 simulator pass on the picker, tip and total rows (PR for #5); the Round-up toggle is checked in #6 |
+| R3 | With Round-up on, each Share goes up to the next whole dollar and the screen shows the extra amount paid. | `roundUpRaisesEachShare` |
+| R4 | The preset picker and Round-up toggle stay readable and usable at every Dynamic Type size up to AX5. | manual: AX5 simulator pass on the picker, tip and total rows (PR for #5); the Round-up toggle is laid out and readable at AX5 (simulator), its tap was not exercised on a device |
 | R5 | An empty or zero bill shows no tip and a $0.00 Share. | `emptyBillHasNoTip` |
 
 ## Edge cases

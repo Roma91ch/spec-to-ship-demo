@@ -4,9 +4,10 @@ struct SplitView: View {
     @State private var billText = ""
     @State private var people = 2
     @State private var preset = TipPreset.default
+    @State private var roundUp = false
 
     private var calculator: SplitCalculator {
-        SplitCalculator(bill: Decimal(string: billText) ?? 0, people: people, preset: preset)
+        SplitCalculator(bill: Decimal(string: billText) ?? 0, people: people, preset: preset, roundUp: roundUp)
     }
 
     var body: some View {
@@ -22,6 +23,7 @@ struct SplitView: View {
                         }
                     }
                     .pickerStyle(.menu)
+                    Toggle("Round up", isOn: $roundUp)
                 }
                 Section("Result") {
                     LabeledContent("Tip") {
@@ -34,6 +36,11 @@ struct SplitView: View {
                         Text(calculator.perPerson, format: .currency(code: "USD"))
                             .font(.title3.bold())
                             .accessibilityIdentifier("perPerson")
+                    }
+                    if roundUp {
+                        LabeledContent("Extra paid") {
+                            Text(calculator.roundUpExtra, format: .currency(code: "USD"))
+                        }
                     }
                 }
             }
