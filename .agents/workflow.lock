@@ -1,0 +1,55 @@
+# spec-to-ship workflow lock; written by install.sh
+version v0.1.0
+commit 21d0bacb7feb792354c9f60c27eca897d0663629
+packs ios
+agents claude-code
+file 078f95dace548413f0f88a696e40016ec8103ecb82d7c7bdc2ef9b30e3add251 .agents/packs/ios/edge-cases.md
+file 0ac33e4d0bf287ea050f5ac007ff0735708cb8b98b93c805317738f073a5a529 .agents/packs/ios/pack.conf
+file 8d336b71a71f89371c5cb5465a6c2f2bb098c8897f2d4d49ac9388de8dd064d7 .agents/packs/ios/project-example.md
+file 235dcae93f0faa3380fa6e39c4b5376ef6ba0acc35ab0e342e46639ff8f26559 .agents/packs/ios/README.md
+file 75e5e1082296ab7fecfe46d4f4d1cd22885e588931a3a185575470e5f7cd8410 .agents/packs/ios/recommended-skills.md
+file cb0c3f14979974be0f6651c187e88944e06c284deb2d17f2183fbfe7a9d1cbb4 .agents/packs/ios/reproduction.md
+file 706d1ceee5bc746418a0b02f6220286004e14e726152fac34b0e85efd92681f8 .agents/packs/ios/skill-map.md
+file faab1f43437dd66ede48adc4206b2d5aa9f83b14f7c49cd6a6bec0c03bfa5073 .agents/packs/ios/tiers.md
+file eff3af254693fb0e9f1f5db7155acfffb5d8a5c242ff231e5d99cf03d769dbfe .agents/skills/device-validation/SKILL.md
+file 83a3eeb95f62f28fe155e976d54db9e14b3d167f0f1f7cda1caabd7937693225 .agents/skills/dynamic-type-ui/SKILL.md
+file dc1771971f506e078a377069f4dd733a173e34765ac0109b4e3e827d6258f7d5 .agents/skills/finish-task/SKILL.md
+file 5507ae801bada9121ce2f8e0392a4ad66ad7fe6e084f106dd7f39c4b43a3462c .agents/skills/hitches/SKILL.md
+file d086e873e61e5f923b8b547b3f80076e46b00a9a2a12ae5e777959db1d1dbefb .agents/skills/investigate-bug/SKILL.md
+file a425101a9d7c90dfaf06cb8b277cbc2ff9f79098e4b4a392c19053cd703540c5 .agents/skills/pick-next/SKILL.md
+file 98ce14f8cf7dbc7525e23d1425afa5de51754e526290e8256986d8e17b1af94f .agents/skills/review-fix-loop/SKILL.md
+file 536b99d9829ba294614a9ba029b824b0dfe204ae420a90f5413742fa7a7d2fb7 .agents/skills/review-pr/SKILL.md
+file 30c300161f204c630a5a1432b7c9c9670c3fdc01e161fc529bf18f4a9739c4b3 .agents/skills/ship-issue/SKILL.md
+file 4b91535d44466e776a6654db46477800e5d307ce6d452a89fea57b000fa757e1 .agents/skills/skill-selection/SKILL.md
+file 9e5f49191bfc06aebd12e17378a2a806434d1e565df4c9f3ec2062f2a74ba597 .agents/skills/spec/SKILL.md
+file 3159c2561426044ad8b7a6b91e7916cd613f2a1d1a1419ccaeac558ac5c797da .agents/skills/swiftui-form-editor/SKILL.md
+file bc27fca80f5e67a3897b0e11a06791f6d75696dcc96a85c93cc7bd08a9d926ed .agents/skills/triage-issue/SKILL.md
+file a1d13ac8d0c786a93322c7d105a9f91023c4c02b055927902df1fa87889d5bf5 .agents/skills/verify-delivery/SKILL.md
+file b60dcf15d4b2d4e47b449aa6375efa14c799dfb5aeecb0517fa28dc76ef201a5 .agents/skills/workflow-init/scripts/health-check
+file 8f166ddceb603b78e13639b66a54e1a47fda57bfd7e38066f06e173094d15907 .agents/skills/workflow-init/scripts/status-labels
+file ec33a08f65275ce8e5f4c43625adb932d2a83e0123b70c0fdfad98a4a2b5a9e3 .agents/skills/workflow-init/SKILL.md
+file 361a9ce82fb5e2d1c1ccc0478af3d1095fd20bd64a7da89a45a6b8e31062e191 .agents/templates/adr-template.md
+file 1091b65e8381f80c2b305031aa4d81453c9749136b202d3cfd4271c1969db056 .agents/templates/glossary.md
+file 014c8ba964e272be29c2b69177136974de952d24ecac5c8c042f8ac53afd446f .agents/workflow-check.installed
+file e977c799445224c4bd8d9c783c2571ce825b0922cd58f8640cbd700a3c1fb70f .agents/workflow/agent-workflow.md
+file e660b4c20ed712727d70d8d487d56a2d5fef02c5529a6aafb9380e06ab5d556f .agents/workflow/agents.md
+file 6525d83b312c703a828ef3d8151c0ea50d4318fef86848560ecbf221e684046c .agents/workflow/behavior-doc-template.md
+file 3aec1735e12bd18e735d7d2004c3da32c866fc50bead67bf2fb2ee21859e754f .agents/workflow/GLOSSARY.md
+file 3b98ccf5c2dd8a0cef50c593c74ef85a09823b71c6f2f55744aea774a0576c46 .agents/workflow/orchestration.md
+file 1a14c4135977622c009ba4cbc1204df942757dd376d582c0fe821b62bc90f6be .agents/workflow/README.md
+link ../../.agents/skills/device-validation .claude/skills/device-validation
+link ../../.agents/skills/dynamic-type-ui .claude/skills/dynamic-type-ui
+link ../../.agents/skills/finish-task .claude/skills/finish-task
+link ../../.agents/skills/hitches .claude/skills/hitches
+link ../../.agents/skills/investigate-bug .claude/skills/investigate-bug
+link ../../.agents/skills/pick-next .claude/skills/pick-next
+link ../../.agents/skills/review-fix-loop .claude/skills/review-fix-loop
+link ../../.agents/skills/review-pr .claude/skills/review-pr
+link ../../.agents/skills/ship-issue .claude/skills/ship-issue
+link ../../.agents/skills/skill-selection .claude/skills/skill-selection
+link ../../.agents/skills/spec .claude/skills/spec
+link ../../.agents/skills/swiftui-form-editor .claude/skills/swiftui-form-editor
+link ../../.agents/skills/triage-issue .claude/skills/triage-issue
+link ../../.agents/skills/verify-delivery .claude/skills/verify-delivery
+link ../../.agents/skills/workflow-init .claude/skills/workflow-init
+file 0df31a6d2069ec03ca4673d9ffb9bf1b47c178b1775c44ab2ed6609e3887844c scripts/workflow-check
