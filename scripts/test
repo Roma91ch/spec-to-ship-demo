@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+cd "$(dirname "$0")/.."
+DEST="${TIPSPLIT_TEST_DESTINATION:-platform=iOS Simulator,name=iPhone 17,OS=latest}"
+xcodebuild test -project TipSplit.xcodeproj -scheme TipSplit -destination "$DEST" -quiet
